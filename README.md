@@ -10,6 +10,8 @@
 
 Platform landing zones for the MX tenant built with Terraform. This is the **inception point** for the entire Azure tenant — it is the first project that runs, establishing the management group hierarchy before `platform-workloads` or any other infrastructure project. The solution provisions the management group hierarchy and assigns subscriptions into management groups for platform, landing zone, and sandbox estates. GitHub Actions workflows handle deployment, code quality checks, PR verification, and automated dependency management.
 
+PR Verify runs a production Terraform plan when a non-draft pull request is opened, updated with new commits, or reopened, and when a draft is marked ready for review. Adding or removing labels does not start or cancel a plan.
+
 ## Documentation
 
 - [Bootstrap Guide](docs/bootstrap.md) — One-time setup for state storage, deployment identity, and GitHub configuration
