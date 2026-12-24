@@ -2,6 +2,8 @@
 
 This repository is the Terraform inception point for the Azure tenant. It owns the management-group hierarchy and subscription placement; it does not consume `platform-workloads` remote state.
 
+Follow the shared [delivery workflow](https://github.com/frasermolyneux/.github/blob/main/docs/delivery-workflow.md). Repository-specific exceptions are listed below.
+
 ## Key locations
 
 - `terraform/management-groups.tf` - tenant management-group hierarchy.
